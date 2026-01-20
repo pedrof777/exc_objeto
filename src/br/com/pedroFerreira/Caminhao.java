@@ -2,7 +2,7 @@
  * @author Pedro Ferreira
  */
 
-package br.com.pedroFerreira;
+package br.com.pedroferreira;
 
 public class Caminhao {
 
